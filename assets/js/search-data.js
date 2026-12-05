@@ -715,18 +715,11 @@ ninja.data = [{
           section: "Teachings",handler: () => {
               window.location.href = "/teachings/introduction-to-machine-learning/";
             },},{
-        id: 'social-cv',
-        title: 'CV',
-        section: 'Socials',
-        handler: () => {
-          window.open("/assets/pdf/cv_felipe.pdf", "_blank");
-        },
-      },{
         id: 'social-email',
         title: 'email',
         section: 'Socials',
         handler: () => {
-          window.open("mailto:%66%65%6C%69%70%65%72%63%72.%65%6E%67@%67%6D%61%69%6C.%63%6F%6D", "_blank");
+          window.open("mailto:%66%65%6C%69%70%65.%72%65%69%73%63%61%6D%70@%67%6D%61%69%6C.%63%6F%6D", "_blank");
         },
       },{
         id: 'social-linkedin',
